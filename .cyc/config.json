@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "commands": [
+      {
+        "id": "test",
+        "command": "cmd",
+        "args": ["/c", "npm", "test", "--", "--watchAll=false"],
+        "timeoutMs": 300000
+      },
+      {
+        "id": "build",
+        "command": "cmd",
+        "args": ["/c", "npm", "run", "build"],
+        "timeoutMs": 600000
+      }
+    ]
+  },
+  "limits": {
+    "maxAttempts": 3,
+    "maxNoProgress": 2
+  }
+}
