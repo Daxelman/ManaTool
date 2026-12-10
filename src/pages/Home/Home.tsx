@@ -102,11 +102,14 @@ const Home = () => {
           !result ? "min-h-[40vh] justify-center" : ""
         }`}
       >
-        <div className="w-full max-w-xl">
+        <div className="w-full max-w-xl px-4">
           <DeckListInput
             onSubmit={handleSubmit}
             loading={loading}
             loadingStatus={loadingStatus}
+            unrecognizedCount={
+              result && manaBreakdown ? result.notFound.length : undefined
+            }
           />
         </div>
 
