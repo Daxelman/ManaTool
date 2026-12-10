@@ -1,9 +1,10 @@
-@import url("https://googleapis.com");
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&family=Roboto+Mono&display=swap");
 @import "tailwindcss";
 @plugin "flyonui";
 
 @theme {
   --font-roboto: "Roboto", sans-serif;
+  --font-roboto-mono: "Roboto Mono", monospace;
 }
 
 body {

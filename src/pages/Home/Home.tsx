@@ -5,6 +5,7 @@ import type { ScryfallCard } from "../../types/scryfall";
 import { ManaBreakdown, optimizeMana } from "../../services/optimizer";
 import DeckListInput from "../../components/DeckListInput";
 import ManaBreakdownSection from "../../components/ManaBreakdownSection";
+import NotRecognizedCallout from "../../components/NotRecognizedCallout";
 
 type CardEntry = {
   quantity: number;
@@ -102,27 +103,23 @@ const Home = () => {
           !result ? "min-h-[40vh] justify-center" : ""
         }`}
       >
-        <div className="w-full max-w-xl">
+        <div className="w-full max-w-xl px-4">
           <DeckListInput
             onSubmit={handleSubmit}
             loading={loading}
             loadingStatus={loadingStatus}
+            unrecognizedCount={
+              result && manaBreakdown ? result.notFound.length : undefined
+            }
           />
         </div>
 
         {result && manaBreakdown && (
-          <div className="w-full max-w-2xl text-center">
+          <div className="flex w-full max-w-[704px] flex-col gap-8 px-4 pb-16 font-roboto">
             <ManaBreakdownSection manaBreakdown={manaBreakdown} />
-            {result.notFound.length > 0 && (
-              <>
-                <h2>Card(s) Not Recognized ({result.notFound.length})</h2>
-                <ul className="not-found-list">
-                  {result.notFound.map((card) => (
-                    <li key={card.name}>{card.name}</li>
-                  ))}
-                </ul>
-              </>
-            )}
+            <NotRecognizedCallout
+              names={result.notFound.map((card) => card.name)}
+            />
           </div>
         )}
       </div>
