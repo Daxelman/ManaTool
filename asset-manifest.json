@@ -1,13 +1,14 @@
 {
   "files": {
-    "main.css": "/ManaTool/static/css/main.1da70442.css",
-    "main.js": "/ManaTool/static/js/main.7a373cde.js",
+    "main.css": "/ManaTool/static/css/main.4e346897.css",
+    "main.js": "/ManaTool/static/js/main.4b9176dd.js",
+    "static/media/icon-alert.svg": "/ManaTool/static/media/icon-alert.cea947cf99d37ecd8374315c516379bd.svg",
     "index.html": "/ManaTool/index.html",
-    "main.1da70442.css.map": "/ManaTool/static/css/main.1da70442.css.map",
-    "main.7a373cde.js.map": "/ManaTool/static/js/main.7a373cde.js.map"
+    "main.4e346897.css.map": "/ManaTool/static/css/main.4e346897.css.map",
+    "main.4b9176dd.js.map": "/ManaTool/static/js/main.4b9176dd.js.map"
   },
   "entrypoints": [
-    "static/css/main.1da70442.css",
-    "static/js/main.7a373cde.js"
+    "static/css/main.4e346897.css",
+    "static/js/main.4b9176dd.js"
   ]
 }
